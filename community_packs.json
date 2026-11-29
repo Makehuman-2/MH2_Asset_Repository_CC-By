@@ -279,6 +279,14 @@
             "base": "hm08",
             "type": "clothes",
             "size": 35.9
+        },
+        "hm08-Elvs_grump_kit_CC-by.zip": {
+            "descr": "Elvs Ronald Grump kit, not including targets or clothing-readme has a list of all that is needed-Now updated with PBR and checked for errors.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/hm08-Elvs_grump_kit_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/gits_grump_demo.png",
+            "base": "hm08",
+            "type": ["clothes","hair","skins"],
+            "size": 25.1
         }
     }
 }
