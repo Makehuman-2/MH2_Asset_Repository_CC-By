@@ -256,7 +256,7 @@
             "type": "hair",
             "size": 222.0
         },
-        "legacy_CC-by_footwear_pk1.zip": {
+        "legacy-CC-by_footwear_pk1.zip": {
             "descr": "A collection of legacy footwear for makehuman software family models from the community",
             "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy_CC-by_footwear_pk1.zip",
             "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/cc-by_shoe_pk_demo.png",
@@ -287,6 +287,22 @@
             "base": "hm08",
             "type": ["clothes","hair","skins"],
             "size": 25.1
+        },
+        "legacy-costume_pack_CC-by.zip": {
+            "descr": "legacy costume kit CC-by for models of all types and genres.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-costume_pack_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_costume_demo.png",
+            "base": "hm08",
+            "type": ["clothes","hair","skins"],
+            "size": 611.0
+        },
+        "legacy-Dress_pack_CC-by.zip": {
+            "descr": "legacy costume kit CC-by for models of all types and genres.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Dress_pack_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_dress_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 148.0
         }
     }
 }
