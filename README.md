@@ -32,3 +32,5 @@ This will continue to be added to from past present and future- at the pace I an
 - hm08-legacy jewellery pack 1 CCby. A large collection of jewellery made by the community updated to pbr and checked for missing and broken items.
 - hm08-realistic skins pack 1 ccby. A large collection of skins made by the community updated to pbr and checked for errors.
 - hm08-Elvs Grump kit-updated to pbr and fixed of errors.
+- legacy-CC-by Costume Pack
+- legacy-CC-by Dress Pack
