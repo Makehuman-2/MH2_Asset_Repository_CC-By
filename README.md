@@ -34,3 +34,5 @@ This will continue to be added to from past present and future- at the pace I an
 - hm08-Elvs Grump kit-updated to pbr and fixed of errors.
 - legacy-CC-by Costume Pack
 - legacy-CC-by Dress Pack
+- legacy-CCby Fire racing suit kit by Elvaerwyn.
+- legacy non skeletal fantasy body part kit CC-by.
