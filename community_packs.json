@@ -303,6 +303,22 @@
             "base": "hm08",
             "type": "clothes",
             "size": 148.0
+        },
+        "legacy-Elvs_racing_suit_kit_CC-by.zip": {
+            "descr": "legacy racing fire suits for him and her by Elvaerwyn-CC-by.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Elvs_racing_suit_kit_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/demo_race_suit.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 2.42
+        },
+        "legacy-Nonskeletal_fantasy_parts_CC-by.zip": {
+            "descr": "legacy non skeletal boty parts for fantasy characters of all types and genres.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Nonskeletal_fantasy_parts_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/nonskeletal_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 51.3
         }
     }
 }
