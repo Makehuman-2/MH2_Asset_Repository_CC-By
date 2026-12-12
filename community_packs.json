@@ -319,6 +319,38 @@
             "base": "hm08",
             "type": "clothes",
             "size": 51.3
+        },
+        "legacy-M_Superhero_pk_CC-by.zip": {
+            "descr": "A large assortment of equipment needed to create a male superhero. CC-by mostly Culturallibre.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-M_Superhero_pk_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/malesuperhero_demo.png",
+            "base": "hm08",
+            "type": ["clothes","skins"],
+            "size": 71.4
+        },
+        "legacy-Swimwear_pk_CC-by.zip": {
+            "descr": "legacy pack of assorted swimwear for the family CC-by.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Swimwear_pk_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccbyswim_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 88.2
+        },
+        "legacy-Accessories_pack_CC-by.zip": {
+            "descr": "legacy pack of assorted accessories for many occasions for models CC-by.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Accessories_pack_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_access_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 46.7
+        },
+        "legacy-F_Superhero_pk_cc-by.zip": {
+            "descr": "A large assortment of equipment needed to create a female superhero. CC-by mostly Culturallibre.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-F_Superhero_pk_cc-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/heroine_demo.png",
+            "base": "hm08",
+            "type": ["clothes","skins"],
+            "size": 11.3
         }
     }
 }
