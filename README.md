@@ -26,13 +26,19 @@ This will continue to be added to from past present and future- at the pace I an
 - legacy-PD_Horse_Riding_set_CC-by.zip. CC-by Punkduck. A small set of equipment for riding horses female models only.
 - legacy-hair_pack1_CC-by.zip. A large collection of hair from the community.
 - Tigra Set by Culturelibre. CC-by.
-- legacy-jewellery_CC_by.zip. A collection of jewellery from the community for both genders.
+- Legacy-jewellery_CC_by.zip. A collection of jewellery from the community for both genders.
 - hm08 hair pack1.  A large collection of hair from the community updated to pbr and checked for errors.
 - legacy footwear pack 1. A large collection of shoes from the community.
 - hm08-legacy jewellery pack 1 CCby. A large collection of jewellery made by the community updated to pbr and checked for missing and broken items.
 - hm08-realistic skins pack 1 ccby. A large collection of skins made by the community updated to pbr and checked for errors.
 - hm08-Elvs Grump kit-updated to pbr and fixed of errors.
-- legacy-CC-by Costume Pack
-- legacy-CC-by Dress Pack
-- legacy-CCby Fire racing suit kit by Elvaerwyn.
-- legacy non skeletal fantasy body part kit CC-by.
+- Legacy-CC-by Costume Pack. A pack of misc costume equipment for models.
+- Legacy-CC-by Dress Pack. A pack of dresses made by the community.
+- Legacy-CCby Fire racing suit kit by Elvaerwyn.
+- Legacy non skeletal fantasy body part pack CC-by.
+- Legacy Male Superhero kit CC-By.
+- Legacy Swimwear Pack CC-by.
+- Legacy Accessories Pack CC-by.
+- Legacy Female Superhero Kit CC-by.
+- Legacy Superbaby by Culturelibre.
+- Legacy the unified superheroes pack CC-by. Both Gender pack.
