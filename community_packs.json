@@ -351,6 +351,22 @@
             "base": "hm08",
             "type": ["clothes","skins"],
             "size": 11.3
+        },
+        "hm08-Cultures_Tigra_kit_CC-by.zip": {
+            "descr": "A Tigra Fan Art Kit by Culturelibre-CC-by",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/hm08-Cultures_Tigra_kit_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/culture_tigra_demo.png",
+            "base": "hm08",
+            "type": ["clothes","hair","skins"],
+            "size": 2.38
+        },
+        "legacy-CL_superbaby_cc-by.zip": {
+            "descr": "A Tigra Fan Art Kit by Culturelibre-CC-by",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-CL_superbaby_cc-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/superbaby_demo.png",
+            "base": "hm08",
+            "type": ["clothes","hair","skins"],
+            "size": 1.16
         }
     }
 }
