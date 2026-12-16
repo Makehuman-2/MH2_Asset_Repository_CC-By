@@ -25,7 +25,7 @@ This will continue to be added to from past present and future- at the pace I an
 - hm08-Elvs_grump_kit_CC-by.zip Elvs Grump kit. CC-by Elvaerwyn.
 - legacy-PD_Horse_Riding_set_CC-by.zip. CC-by Punkduck. A small set of equipment for riding horses female models only.
 - legacy-hair_pack1_CC-by.zip. A large collection of hair from the community.
-- Tigra Set by Culturelibre. CC-by.
+- Tigra Set by Culturelibre. CC-by. legacy and hm08
 - Legacy-jewellery_CC_by.zip. A collection of jewellery from the community for both genders.
 - hm08 hair pack1.  A large collection of hair from the community updated to pbr and checked for errors.
 - legacy footwear pack 1. A large collection of shoes from the community.
@@ -42,3 +42,4 @@ This will continue to be added to from past present and future- at the pace I an
 - Legacy Female Superhero Kit CC-by.
 - Legacy Superbaby by Culturelibre.
 - Legacy the unified superheroes pack CC-by. Both Gender pack.
+- Legacy the superbaby pack by culturlibre. CC-by.
