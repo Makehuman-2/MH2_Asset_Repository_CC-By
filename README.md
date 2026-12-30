@@ -43,3 +43,6 @@ This will continue to be added to from past present and future- at the pace I an
 - Legacy Superbaby by Culturelibre.
 - Legacy the unified superheroes pack CC-by. Both Gender pack.
 - Legacy the superbaby pack by culturlibre. CC-by.
+- Legacy Ballet kit CC-by.
+- Legacy Tops Pack CC-by.
+- hm08 Costumes CCby.
