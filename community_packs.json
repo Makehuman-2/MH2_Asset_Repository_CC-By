@@ -289,7 +289,7 @@
             "size": 25.1
         },
         "legacy-costume_pack_CC-by.zip": {
-            "descr": "legacy costume kit CC-by for models of all types and genres.",
+            "descr": "legacy costume kit CC-by for models of all types and genres-be aware this pack has many issues.",
             "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-costume_pack_CC-by.zip",
             "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_costume_demo.png",
             "base": "hm08",
@@ -376,13 +376,37 @@
             "type": ["clothes","hair","skins"],
             "size": 4.49
         },
-        "hm08-Dress_pk_CC-by.zip ": {
+        "hm08-Dress_pk_CC-by.zip": {
             "descr": "legacy dress kit CC-by for female models updated to pbr and checked for errors.",
             "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/hm08-Dress_pk_CC-by.zip",
             "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_dress_demo.png",
             "base": "hm08",
             "type": "clothes",
             "size": 174.0
+        },
+        "legacy-Ballet_pk1_CC-by.zip": {
+            "descr": "legacy ballet equipment kit CC-by for female models.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-Ballet_pk1_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ballet_set_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 68.0
+        },
+        "legacy-tops_pk1_CC-by.zip": {
+            "descr": "a large legacy assortment of tops/shirts CC-by for makehuman family software models.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/legacy-tops_pk1_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccbytops_demo.png",
+            "base": "hm08",
+            "type": "clothes",
+            "size": 267.0
+        },
+        "hm08-costume_pack_CC-by.zip": {
+            "descr": "legacy costume kit CC-by for models of all types and genres updated to pbr and fixed/checked for errors There are many issues with legacy version of this pack.",
+            "url": "Makehuman-2/MH2_Asset_Repository_CC-By/releases/download/CC-by/hm08-costume_pack_CC-by.zip",
+            "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CC-By/blob/main/Resource/ccby_costume_demo.png",
+            "base": "hm08",
+            "type": ["clothes","hair","skins"],
+            "size": 179.0
         }
     }
 }
